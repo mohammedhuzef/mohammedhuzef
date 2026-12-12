@@ -83,10 +83,9 @@ I am a B.E. Information Science Engineering student from Mangaluru, India. I enj
 <div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammedhuzef&theme=tokyo-night&hide_border=true" alt="Mohammed Huzef's contribution graph" />
-
-</div>
-
-## What I’m working toward
+<a href="https://github.com/mohammedhuzef">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mohammedhuzef&theme=tokyo-night&hide_border=true&area=true" alt="Mohammed Huzef's GitHub activity graph" />
+</a>
 
 > Creating reliable, accessible, and useful digital products—one project, one lesson, and one commit at a time.
 
