@@ -20,7 +20,7 @@
 I am a B.E. Information Science Engineering student from Mangaluru, India. I enjoy turning ideas into useful, responsive web experiences and learning how AI can make them smarter. I care about clean interfaces, practical problem-solving, and shipping projects that people can actually use.
 
 - 🔭 **Currently building:** real-world web projects and improving my developer portfolio.
-- 🌱 **Currently learning:** AI/ML foundations, Python, modern deployment, and better product design.
+- 🌱 **Currently learning:** AI/ML foundations, Python, machine-learning model training, modern deployment, and better product design.
 - 🤝 **Open to collaborate on:** student projects, hackathons, beginner-friendly open source, and web apps.
 - 💬 **Ask me about:** HTML, CSS, Python basics, Git/GitHub, prompts, and deploying a project.
 - ⚡ **Goal:** learn in public, build consistently, and grow into a thoughtful software engineer.
@@ -52,10 +52,10 @@ I am a B.E. Information Science Engineering student from Mangaluru, India. I enj
 
 - Responsive web development
 - Python programming
-- AI & Machine Learning fundamentals
+ AI & Machine Learning fundamentals
+- Data preparation and machine-learning model training
+- Model evaluation and experimentation with Kaggle/Google Colab
 - Prompt engineering
-- Deployment and backend services
-
     </td>
     <td valign="top" width="50%">
 
@@ -92,7 +92,9 @@ I am a B.E. Information Science Engineering student from Mangaluru, India. I enj
 
 If you have an idea, a student project, or a collaboration in mind, feel welcome to connect with me on [LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/) or explore my [GitHub repositories](https://github.com/mohammedhuzef?tab=repositories).
 
----
+### My AI/ML learning path
+
+I am building my foundation step by step: understanding data, training beginner-friendly machine-learning models in Python, evaluating results, and documenting what I learn through projects and Kaggle notebooks. My goal is to combine this AI/ML knowledge with web development to create practical applications.
 
 <div align="center">
   <i>Thanks for visiting—let's learn and build something meaningful.</i>
