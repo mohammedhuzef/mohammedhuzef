@@ -73,11 +73,6 @@ I am a B.E. Information Science Engineering student from Mangaluru, India. I enj
 
 ## GitHub activity
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mohammedhuzef&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Mohammed Huzef's GitHub statistics" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=mohammedhuzef&theme=tokyonight&hide_border=true" alt="Mohammed Huzef's contribution streak" />
-
 </div>
 
 <div align="center">
